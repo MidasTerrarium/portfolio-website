@@ -22,12 +22,27 @@
                     Sample description
                 </p>
             </div>
-            <a href="" class="full-container-button">▼</a>
+            <button id="dropdown-button" href="" class="full-container-button" aria-expanded="false">▼</button>
+            <div id="dropdown-container" class="dropdown-container" hidden></div>
         </div>
     </header>
 </template>
 
+<template id="dropdown-section">
+    <div class="dropdown-section">
+        <h2 id="title" class="dropdown-title"></h2>
+        <div id="description" class="dropdown-content"></div>
+    </div>
+</template>
+
 <body>
+    <nav>
+        <ul>
+            <li><a class="cta-button" href = "index.html">Home</a></li>
+            <h1>PORTFOLIO</h1>
+            <li><a class="cta-button secondary" href = "https://www.linkedin.com/in/midas-hill-816ba1254/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+    </nav>
     <div id="container"></div>
 
     <script>
@@ -61,19 +76,60 @@
                     sectionLink.href = steamLink;
 
                     const description = clone.getElementById('description');
-                    description.innerHTML = "";
+                    description.innerHTML = readDescription(lines, 3);
+
+
+                    const dropdown = clone.getElementById('dropdown-container');
                     for(let i = 3; i < lines.length; i++)
                     {
-                        var line = lines[i];
-                        if (line == "DESCRIPTION") continue;
-                        if (line == "") description.innerHTML += "<br>"
-                        if (line == "END DESCRIPTION") break;
-                        description.innerHTML += line;
+                        if (lines[i]=="SECTION") dropdown.appendChild(readSection(lines, i));
                     }
+                    
+                    const button = clone.getElementById('dropdown-button');
+                    button.addEventListener("click", () => 
+                    {
+                        const isExpanded = button.getAttribute("aria-expanded") === "true";
+                        dropdown.hidden = isExpanded;
+                        button.setAttribute("aria-expanded", String(!isExpanded));
+                        button.textContent = isExpanded ? "▼" : "▲";
+                    });
 
                     container.appendChild(clone);
                 })
             } 
+        }
+
+        function readDescription(lines, startValue)
+        {
+            let description = "";
+            for(let i = startValue; i < lines.length; i++)
+            {
+                var line = lines[i];
+                if (line == "DESCRIPTION") continue;
+                if (line == "") description += "<br><br>"
+                if (line == "END DESCRIPTION") break;
+                description += line;
+            }
+            return description;
+        }
+
+        function readSection(lines, startValue)
+        {
+            const template = document.getElementById('dropdown-section');
+            const section = template.content.cloneNode(true);
+
+            const title = section.getElementById('title')
+            const description = section.getElementById('description')
+
+            for(let i = startValue; i < lines.length; i++)
+            {
+                var line = lines[i];
+                if (line.startsWith("TITLE:")) title.textContent = line.replace("TITLE:", "");
+                if (line == "DESCRIPTION") description.innerHTML = readDescription(lines, i);
+                if (line == "END SECTION") break;
+            }
+            
+            return section;
         }
 
     </script>
