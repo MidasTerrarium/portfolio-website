@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
-    <link rel="stylesheet" href="Assets/style.css">
+    <link rel="stylesheet" href="../Assets/style.css">
 </head>
 
 <template id="portfolio-section">
@@ -13,7 +13,7 @@
             <div class="clickable-image-container">
                 <a id="section-link" href="" target="_blank" rel="noopener noreferrer">
                     <img id="section-image" width="500px" src="">
-                    <img src="Images/SteamLogo-Visit.png" class="hover-only-image">
+                    <img src="../Images/SteamLogo-Visit.png" class="hover-only-image">
                 </a>
             </div>
             <div class = "text-container">
@@ -38,7 +38,7 @@
 <body>
     <nav>
         <ul>
-            <li><a class="cta-button" href = "index.html">Home</a></li>
+            <li><a class="cta-button" href = "../">Home</a></li>
             <h1>PORTFOLIO</h1>
             <li><a class="cta-button secondary" href = "https://www.linkedin.com/in/midas-hill-816ba1254/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
         </ul>
@@ -61,7 +61,7 @@
             for (const file of files)
             {
                 const clone = template.content.cloneNode(true);
-                const response = await fetch('portfolio-assets/'+file+'.md')
+                const response = await fetch('../portfolio-assets/'+file+'.md')
                 .then(response => response.text())
                 .then(data => {
                     var lines = data.split(/\r?\n/);
@@ -71,7 +71,7 @@
 
                     clone.getElementById('title').textContent = title;
                     const sectionImage = clone.getElementById('section-image');
-                    sectionImage.src = imagePath;
+                    sectionImage.src = "../" + imagePath;
                     const sectionLink = clone.getElementById('section-link');
                     sectionLink.href = steamLink;
 
