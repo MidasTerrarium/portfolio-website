@@ -67,6 +67,29 @@ nav a:hover
     text-decoration: underline;
 }
 
+.portfolio-header {
+    width: 100%;
+    padding: 15px 30px;
+    box-sizing: border-box ;
+}
+
+.portfolio-header ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 26em;
+}
+
+.portfolio-header h1 {
+    margin: 0;
+    text-align: center;
+    font-size: 28px;
+}
+
+
 header, section
 {
     margin: 2em auto;
@@ -264,6 +287,11 @@ em
     animation: wiggle;
     animation-duration: 1s;
     animation-iteration-count: infinite;
+}
+
+button
+{
+    cursor: pointer;
 }
 
 @keyframes colorShift {
