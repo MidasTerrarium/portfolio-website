@@ -18,7 +18,7 @@ END DESCRIPTION
 END SECTION
 
 SECTION
-TITLE:Dialgue System - Tech
+TITLE:Dialogue System - Tech
 IMAGE:
 DESCRIPTION
 Horse Riding Classic has a significant number of NPCs for the player to interact with. To facilitate this, I created a simple dynamic dialogue system with built-in save-data support that was used throughout the entire game.
