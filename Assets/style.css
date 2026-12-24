@@ -35,6 +35,16 @@ h1, h2, h3
     font-family: Babas Neue, Arial, Helvetica, sans-serif;
 }
 
+h1 
+{
+    font-size: 2.5rem;
+}
+
+h2 
+{
+    font-size: 2rem;
+}
+
 nav 
 {
     margin: 1em auto 3em auto;
@@ -73,7 +83,8 @@ nav a:hover
     text-decoration: underline;
 }
 
-.portfolio-header {
+.portfolio-header
+{
     width: 100%;
     padding: 15px 30px;
     box-sizing: border-box ;
@@ -155,6 +166,16 @@ header, section
     display: none;
 }
 
+.dropdown-section:nth-child(odd) h2
+{
+    color: var(--primary-color);
+}
+
+.dropdown-section:nth-child(even) h2
+{
+    color: var(--secondary-color);
+}
+
 header img
 {
     max-width: 100%;
@@ -168,9 +189,10 @@ header img
     flex: 0 1 35em;
 }
 
-h1 
+.part-line
 {
-    font-size: 2.5rem;
+    width: 81%;
+    margin: 0 auto;
 }
 
 .text-container p
@@ -257,21 +279,16 @@ section
     text-align: center;
 }
 
-h2 
+
+
+.portfolio-section-header
 {
-    font-size: 2rem;
+    font-weight: bold;
+    padding: 0em 4.5em 0em;
+    text-transform:uppercase;
 }
 
-.dropdown-section:nth-child(odd) h2
-{
-    color: var(--primary-color);
-}
 
-/* Even-numbered sections */
-.dropdown-section:nth-child(even) h2
-{
-    color: var(--secondary-color);
-}
 
 section p
 {
