@@ -1,6 +1,7 @@
 TITLE:Horse Riding Classic
 IMAGE:Images\HRCMainCapsule.png
 STEAMLINK:https://store.steampowered.com/app/4384880/Horse_Riding_Classic/
+RELEASELINE:Released Feb 19, 2026 • 6 Person Team
 DESCRIPTION
 A small, humorous passion project developed over the course of <strong>one month</strong> for the <strong>Steam Horse Fest.</strong> The game grossed a humble <span class="extra-strong">$15,000</span> and provided pivotal learning in <strong>community building.</strong> The game was also speedran for the <strong>Galloping For The Gals</strong> charity event supporting the Malala Fund.
 

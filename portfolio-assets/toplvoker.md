@@ -1,6 +1,7 @@
 TITLE:Toplvoker
 IMAGE:Images\ToplvokerCapsule.png
 ITCHLINK:https://midastg.itch.io/toplvoker
+RELEASELINE:Released April 30, 2026 • 5 Person Team
 DESCRIPTION
 Toplvoker is a short horror-themed narrative experience about discovering which guest in a manor is secretly a monster. The game was developed over the course of <stromg>1 week</strong> for the <strong>2026 Screamology Game Jam.</strong> Overall, we scored <strong>3rd in story</strong> and were hand-selected for the <strong>gHost's Choice Award.</strong>
 

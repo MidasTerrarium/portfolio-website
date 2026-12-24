@@ -10,12 +10,14 @@
 <template id="portfolio-section">
     <header>
         <div class="portfolio-piece-container">
-            <div class="clickable-image-container">
-                <a id="section-link" href="" target="_blank" rel="noopener noreferrer">
-                    <img id="section-image" width="500px" src="">
-                    <img id="link-image" class="hover-only-image">
-                </a>
-            </div>
+            <div class = "vertical-container">
+                <div class="clickable-image-container">
+                    <a id="section-link" href="" target="_blank" rel="noopener noreferrer">
+                        <img id="section-image" width="500px" src="">
+                        <img id="link-image" class="hover-only-image"></a>
+                </div>
+                <p id="release-line">RELEASE LINE</p>
+            </div>    
             <div class = "text-container">
                 <h1 id="title">Template Title</h1>
                 <p id="description">
@@ -77,29 +79,38 @@
                     var lines = data.split(/\r?\n/);
                     var title = lines[0].replace("TITLE:", "");
                     var imagePath = lines[1].replace("IMAGE:","");
+                    var link = lines[2];
+                    var releaseLine = lines[3].replace("RELEASELINE:","");
 
+                    //set title and image
                     clone.getElementById('title').textContent = title;
                     const sectionImage = clone.getElementById('section-image');
                     sectionImage.src = "../" + imagePath;
                     
+                    //set link to page and link image
                     const sectionLink = clone.getElementById('section-link');
                     const linkImage = clone.getElementById('link-image')
-                    if (lines[2].startsWith("STEAMLINK:"))
+                    if (link.startsWith("STEAMLINK:"))
                     {
-                        sectionLink.href = lines[2].replace("STEAMLINK:","")
+                        sectionLink.href = link.replace("STEAMLINK:","")
                         linkImage.src = "../Images/VisitSteam.png"
                     }
-                    else if (lines[2].startsWith("ITCHLINK:"))
+                    else if (link.startsWith("ITCHLINK:"))
                     {
-                        sectionLink.href = lines[2].replace("ITCHLINK:","")
+                        sectionLink.href = link.replace("ITCHLINK:","")
                         linkImage.src = "../Images/VisitItch.png"
                     }
-
+                    
+                    //set release line
+                    clone.getElementById('release-line').textContent = releaseLine;
+                    
+                    //set description
                     const description = clone.getElementById('description');
-                    description.innerHTML = readDescription(lines, 3);
+                    description.innerHTML = readDescription(lines, 4);
 
+                    //set dropdown data
                     const dropdown = clone.getElementById('dropdown-container');
-                    for(let i = 3; i < lines.length; i++)
+                    for(let i = 4; i < lines.length; i++)
                     {
                         if (lines[i]=="SECTION") dropdown.appendChild(readSection(lines, i));
                     }

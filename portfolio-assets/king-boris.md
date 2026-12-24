@@ -1,6 +1,7 @@
 TITLE:The Tail of King Boris of Oris
 IMAGE:Images\ToKBoOThumbnail.png
 ITCHLINK:https://brevillo.itch.io/the-tail-of-king-boris
+RELEASELINE:Released Aug 10, 2025 • 3 Person Team
 DESCRIPTION
 The Tail of King Boris of Oris is a short narrative experience about a power-hungry king who was turned into the Ouroboros and cursed to consume his entire kingdom. It was developed over the course of <strong>3 days</strong> for the <strong>GMTK 2025 Game Jam</strong>. It performed extremely well in the Game Jam, scoring <strong>5th in Narrative</strong> across 9,500+ entries.
 

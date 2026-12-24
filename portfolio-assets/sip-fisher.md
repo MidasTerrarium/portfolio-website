@@ -1,6 +1,7 @@
 TITLE:Sip Fisher
 IMAGE:Images/SipFisherMainCapsule.png
 STEAMLINK:https://store.steampowered.com/app/3680510/Sip_Fisher/
+RELEASELINE:Released Aug 27, 2025 • 8 Person Team
 DESCRIPTION
 The cozy incremental game about sucking a lake up with a straw. It was a short student project with only <strong>three months development.</strong> It has grossed over <span class="extra-strong">$130,000</span> in revenue since it's release in August, 2025. The game was nominated for the <strong>2026 IGF Best Student Game Award.</strong>
 

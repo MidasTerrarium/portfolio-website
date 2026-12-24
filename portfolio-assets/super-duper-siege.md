@@ -1,6 +1,7 @@
 TITLE:Super Duper Siege
 IMAGE:Images\SuperDuperSiegeMainCapsule.png
 STEAMLINK:https://store.steampowered.com/app/4698100/Super_Duper_Siege/
+RELEASELINE:Releasing Q2, 2027 • 6 Person Team
 DESCRIPTION
 A roguelite strategy tower defense game where you can combine upgrades to build your own towers! Super Duper Siege has been <strong>in development</strong> for the past <strong>seven months.</strong>
 
