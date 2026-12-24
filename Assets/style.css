@@ -226,6 +226,12 @@ header img
     opacity: 0.7;
 }
 
+.clickable-image-container.no-hover:hover img
+{
+    transform: none;
+    opacity: 1;
+}
+
 .clickable-image-container:hover .hover-only-image
 {
     opacity: 1;

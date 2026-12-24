@@ -11,7 +11,7 @@
     <header>
         <div class="portfolio-piece-container">
             <div class = "vertical-container">
-                <div class="clickable-image-container">
+                <div id="image-container" class="clickable-image-container">
                     <a id="section-link" href="" target="_blank" rel="noopener noreferrer">
                         <img id="section-image" width="500px" src="">
                         <img id="link-image" class="hover-only-image"></a>
@@ -51,9 +51,14 @@
     <h2 class="portfolio-section-header">Professional Projects</h2>
     <hr class="part-line">
     <div id="professional-container"></div>
+
     <h2 class="portfolio-section-header">Game Jams</h2>
     <hr class="part-line">
     <div id="game-jams-container"></div>
+
+    <!-- <h2 class="portfolio-section-header">Student Projects</h2>
+    <hr class="part-line">
+    <div id="student-projects-container"></div> -->
 
     <script>
         const professionalProjects = 
@@ -66,7 +71,7 @@
         const gameJamProjects =
         [
             "king-boris",
-            "toplvoker"
+            "toplvoker",
         ]
 
         const template = document.getElementById('portfolio-section');
@@ -95,15 +100,20 @@
                     //set link to page and link image
                     const sectionLink = clone.getElementById('section-link');
                     const linkImage = clone.getElementById('link-image')
+                    const imageContainer = clone.getElementById('image-container');
                     if (link.startsWith("STEAMLINK:"))
                     {
-                        sectionLink.href = link.replace("STEAMLINK:","")
-                        linkImage.src = "../Images/VisitSteam.png"
+                        sectionLink.href = link.replace("STEAMLINK:","");
+                        linkImage.src = "../Images/VisitSteam.png";
                     }
                     else if (link.startsWith("ITCHLINK:"))
                     {
-                        sectionLink.href = link.replace("ITCHLINK:","")
-                        linkImage.src = "../Images/VisitItch.png"
+                        sectionLink.href = link.replace("ITCHLINK:","");
+                        linkImage.src = "../Images/VisitItch.png";
+                    }
+                    else
+                    {
+                        disableClickableImage(sectionLink, linkImage, imageContainer);   
                     }
                     
                     //set release line
@@ -166,6 +176,15 @@
             }
             
             return section;
+        }
+
+        function disableClickableImage(sectionLink, linkImage, imageContainer)
+        {
+            sectionLink.removeAttribute("href");
+            sectionLink.style.pointerEvents = "none";
+            sectionLink.style.cursor = "default";
+            linkImage.style.display = "none";
+            imageContainer.classList.toggle('no-hover', true);
         }
 
     </script>
