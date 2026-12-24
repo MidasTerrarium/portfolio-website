@@ -12,8 +12,14 @@ SECTION
 TITLE:Development 
 IMAGE:
 DESCRIPTION
-I was the only programmer on the project and one of two designers. I developed every mechanic and was a major part of ideation, as well as serving as the team's lead, recruiting artists and sound designers. I developed a dialogue system that the other designer and I used to create the complex branching narrative in such a limited amount of time.
-
-This was my first experience writing anything in the horror genre, a genre that I am very fond of, especially in film. The concept of Toplvoker being a horrific shape-changing creature was inspired by my all-time favorite horror movie, <i>The Thing</i> (1982). While there is a lot of room for improvement in my horror writing, this is a first step that I am very proud of. 
+I was the only programmer on the project and one of two designers. I developed every mechanic and was a major part of ideation, as well as serving as the team's lead, recruiting artists and sound designers. I developed a dialogue system that the other designer and I used to create the complex branching narrative in such a limited amount of time. It's a good example of the value of tools because otherwise I'm not certain we would've been able to finish such a narrative heavy project in the week we were given.
 END DESCRIPTION
 END SECTION
+
+SECTION
+TITLE:Narrative
+IMAGE:
+DESCRIPTION
+This was my first experience writing anything in the horror genre, a genre that I am very fond of, especially in film. The concept of Toplvoker being an evil shape-changing creature was inspired by my all-time favorite horror movie, <i>The Thing</i> (1982). Me and the other designer pulled an all-night work session to get all of the branching dialogue options complete. While there is a lot of room for improvement in my horror writing, our results were solid. It's a first step that I am very proud of.
+END DESCRIPTION
+END SECTION 
