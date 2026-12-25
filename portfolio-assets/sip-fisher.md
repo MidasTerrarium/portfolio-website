@@ -27,3 +27,11 @@ Over the course of three months, I ran four comprehensive playtests which aimed 
 By getting constant recorded feedback, we ensured that design decisions were grounded in referenceable player behavior. These recurring playtests enabled us to embrace change and adapt quickly to pain points. The process kept the team aligned, reduced development risk, and allowed the game’s systems to evolve organically in response to player needs. 
 END DESCRIPTION
 END SECTION
+
+SECTION
+TITLE:Narrative
+IMAGE:
+DESCRIPTION
+One of the first things I identified for the team as our sole researcher was weakpoints in our main inspiration game <i>A Game About Digging a Hole</i>, chief among them being the game's weak ending. I stressed to the team early that we should consider the ending and ensure that it feels as climatic as possible. In retrospect, I believe we may have put TOO much work into the ending. I believe it's too different of an experience for most players, and too difficult. However, I believe that devoting attention to the ending paid off in the long run. Even though the ending isn't complex or very deep, the game does have <bold>something</bold> to say, which isn't very common in the incremental genre, allowing Sip Fisher to stand out a little.
+END DESCRIPTION
+END SECTION
